@@ -1,12 +1,12 @@
-# NWDS manager bots: Terms of Service
+# Eored manager bots: Terms of Service
 
 Effective 1 January 2027
 
-These terms are for Amber and the other Discord bots of Nightwitch Defense Systems (NWDS), a private group of creators who make 3D models and game assets. Where it says Amber, it means each of these bots. By using Amber you accept these terms. If you do not accept them, please do not use Amber.
+These terms are for Amber and the other Discord bots of Eored Defense Systems (Eored), a private group of creators who make 3D models and game assets. Where it says Amber, it means each of these bots. By using Amber you accept these terms. If you do not accept them, please do not use Amber.
 
 ## What Amber does
 
-Amber lets the managers of the NWDS partners work together, posts news, answers questions and collects bug reports and ideas in the servers it was added to. It is free.
+Amber lets the managers of the Eored partners work together, posts news, answers questions and collects bug reports and ideas in the servers it was added to. It is free.
 
 Amber's answers are written by an AI and can be wrong. Please do not rely on them for anything that matters for your health, your safety, your money or your rights.
 
@@ -25,9 +25,9 @@ What you write stays yours. When you send a bug report or an idea, you allow us 
 
 ## No promises
 
-Amber is offered as it is. It can be offline, make mistakes or be switched off at any time. As far as the law allows, NWDS is not liable for damage that comes from using Amber or from not being able to use it.
+Amber is offered as it is. It can be offline, make mistakes or be switched off at any time. As far as the law allows, Eored is not liable for damage that comes from using Amber or from not being able to use it.
 
-Amber is made by NWDS. It is not made, sponsored or approved by Discord or Anthropic.
+Amber is made by Eored. It is not made, sponsored or approved by Discord or Anthropic.
 
 ## Privacy
 
