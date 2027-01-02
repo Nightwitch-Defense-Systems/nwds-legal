@@ -1,4 +1,4 @@
-<p align="center"><img src="brand/banner.png" alt="Kestralmark: Legal" width="100%"></p>
+<p align="center"><img src="brand/banner.png" alt="Kestralmark: Defense. Dominance. Delivered." width="100%"></p>
 
 # Kestralmark: Discord bots
 
