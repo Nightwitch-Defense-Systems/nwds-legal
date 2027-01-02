@@ -1,8 +1,8 @@
-# Eored manager bots: Privacy Policy
+# Kestralmark manager bots: Privacy Policy
 
-Effective 1 January 2027
+Effective 2 January 2027
 
-This page is for Amber and the other Discord bots of Eored Defense Systems (Eored), a private group of creators who make 3D models and game assets. Each bot runs on the computer of one of us. This page says what a bot sees, what we do with it and how you can have it deleted. Where it says Amber, it means each of these bots.
+This page is for Amber and the other Discord bots of Kestralmark (before 2 January 2027: Eored Defense Systems), a private group of creators who make 3D models and game assets. Each bot runs on the computer of one of us. This page says what a bot sees, what we do with it and how you can have it deleted. Where it says Amber, it means each of these bots.
 
 ## What Amber sees
 
@@ -19,13 +19,13 @@ Amber does not read direct messages and does not listen to voice channels.
 - to answer you
 - to collect bug reports, ideas and feedback for our projects
 - to post news, such as new versions and event times
-- to let the managers of the Eored partners work together
+- to let the managers of the Kestralmark partners work together
 
 We do not use it for anything else. We do not sell it, we do not advertise with it, and we do not build profiles of people.
 
 ## Artificial intelligence
 
-Amber's answers are written by an AI. To do that, messages Amber has to read are sent to the AI service Claude, made by Anthropic, which handles them under its own terms and privacy policy. People at Eored supervise Amber and can read the same messages.
+Amber's answers are written by an AI. To do that, messages Amber has to read are sent to the AI service Claude, made by Anthropic, which handles them under its own terms and privacy policy. People at Kestralmark supervise Amber and can read the same messages.
 
 We do not use Discord messages to train AI models, and we do not give them to anybody for that purpose.
 
